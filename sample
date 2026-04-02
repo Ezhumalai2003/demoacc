@@ -1,1 +1,2 @@
-welcome to course
+echo "welcome to course"
+echo " hello "
